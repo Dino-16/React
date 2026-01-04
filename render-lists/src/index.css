@@ -1,0 +1,23 @@
+.list-category {
+  font-size: 2.5em;
+  font-weight: bold;
+  color: #d9d9d9;
+  margin-bottom: 10px;
+  text-align: center;
+  border: 3px solid;
+  border-radius: 5px;
+  background-color: #030405;
+}
+
+.list-items {
+  font-size: 2em;
+  list-style: none;
+  color: #646464;
+  text-align: center;
+  margin: 0;
+}
+
+.list-items li:hover {
+  color: #000000;
+  cursor: pointer;
+}
